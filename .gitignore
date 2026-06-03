@@ -1,0 +1,6 @@
+# Ignore SQLite Database
+blog_db.sqlite
+
+# Ignore local system files
+Thumbs.db
+.DS_Store
