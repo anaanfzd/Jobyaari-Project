@@ -52,6 +52,27 @@ try {
             'image_path' => 'uploads/admit_card.png',
             'content' => '<h2>SSC CHSL 2026 Tier 1 Admit Card – All Regions</h2><p>Staff Selection Commission has officially released the Admit Card for the Combined Higher Secondary Level (CHSL) Tier 1 examination 2026 for all regions. The exam will be conducted in online/CBT mode across multiple cities.</p><h3>Region-wise Status</h3><table><thead><tr><th>SSC Region</th><th>States Covered</th><th>Status</th></tr></thead><tbody><tr><td>SSC NR (Northern Region)</td><td>Delhi, Rajasthan, Uttarakhand</td><td>Available</td></tr><tr><td>SSC ER (Eastern Region)</td><td>West Bengal, Bihar, Jharkhand</td><td>Available</td></tr><tr><td>SSC SR (Southern Region)</td><td>Tamil Nadu, Kerala, Karnataka</td><td>Available</td></tr><tr><td>SSC MPR (Madhya Pradesh)</td><td>MP, Chhattisgarh</td><td>Available</td></tr><tr><td>SSC WR (Western Region)</td><td>Maharashtra, Gujarat</td><td>Available</td></tr></tbody></table><h3>Exam Pattern – Tier 1</h3><ul><li><strong>Mode:</strong> Computer Based Test (CBT)</li><li><strong>Duration:</strong> 60 Minutes</li><li><strong>Questions:</strong> 100 MCQs</li><li><strong>Marking:</strong> +2 for correct | -0.50 for wrong</li><li><strong>Sections:</strong> English, General Intelligence, Quantitative Aptitude, General Awareness</li></ul><h3>How to Download</h3><ol><li>Visit ssc.gov.in</li><li>Go to your regional SSC website</li><li>Find "CHSL Tier 1 2026 Admit Card"</li><li>Login with Registration ID and Password</li><li>Download and print the hall ticket</li></ol>'
         ],
+        [
+            'title' => 'SSC MTS Recruitment 2026: Apply Online for 8,326 Vacancies',
+            'category' => 'Latest Jobs',
+            'short_description' => 'Staff Selection Commission (SSC) has released the notification for Multi-Tasking Staff (MTS) and Havaldar recruitment 2026. Apply online before July 15.',
+            'image_path' => 'uploads/job_recruitment.png',
+            'content' => '<h2>SSC MTS 2026 – Official Notification Out</h2><p>The Staff Selection Commission has released the official recruitment notification for Multi-Tasking (Non-Technical) Staff and Havaldar (CBIC &amp; CBN) Examination 2026. This is a massive opportunity for 10th pass candidates looking for a secure government job.</p><h3>Vacancy Details</h3><table><thead><tr><th>Post Name</th><th>Department</th><th>Total Vacancies</th></tr></thead><tbody><tr><td>MTS (Multi-Tasking Staff)</td><td>Various Ministries/Depts</td><td>4,867</td></tr><tr><td>Havaldar</td><td>CBIC &amp; CBN</td><td>3,459</td></tr></tbody></table><h3>Eligibility Criteria</h3><ul><li><strong>Education:</strong> Matriculation (Class 10th pass) from a recognized Board.</li><li><strong>Age Limit:</strong> 18 to 25 years (MTS) and 18 to 27 years (Havaldar and some MTS posts). Age relaxation applies as per government rules.</li></ul><h3>Selection Process</h3><ol><li>Computer Based Examination (CBE) – Numerical/Mathematical, Reasoning, General Awareness, and English Language.</li><li>Physical Efficiency Test (PET) / Physical Standard Test (PST) – Only for Havaldar posts.</li></ol>'
+        ],
+        [
+            'title' => 'IBPS Clerk 2026 Prelims Result Declared – Check Scorecard & Cut-off Marks',
+            'category' => 'Results',
+            'short_description' => 'The Institute of Banking Personnel Selection has declared the Prelims results for IBPS Clerk 2026. Candidates can check their qualifying status for the Mains Exam.',
+            'image_path' => 'uploads/exam_results.png',
+            'content' => '<h2>IBPS Clerk 2026 – Preliminary Exam Result Out</h2><p>The Institute of Banking Personnel Selection (IBPS) has declared the result of the Online Preliminary Examination for recruitment of Clerical Cadre (CRP Clerks-XVI). Candidates can check their result status by logging into the official portal.</p><h3>Exam Summary</h3><table><thead><tr><th>Event</th><th>Details</th></tr></thead><tbody><tr><td>Exam Mode</td><td>Computer Based Test (CBT)</td></tr><tr><td>Result Status</td><td>Declared (Available until June 25)</td></tr><tr><td>Mains Exam Date</td><td>July 19, 2026 (Expected)</td></tr></tbody></table><h3>Section-wise Expected Cut-off</h3><ul><li><strong>English Language:</strong> 12.50 marks</li><li><strong>Numerical Ability:</strong> 16.25 marks</li><li><strong>Reasoning Ability:</strong> 15.00 marks</li></ul><h3>How to Check Your Result</h3><ol><li>Go to the official website: ibps.in</li><li>Click on the link "Result Status of Online Preliminary Exam for CRP Clerks-XVI"</li><li>Enter your Registration Number/Roll Number and Password/DOB</li><li>Enter the Captcha code and click Login</li><li>Your result status (Qualified/Not Qualified) will be displayed</li></ol>'
+        ],
+        [
+            'title' => 'UPSC Civil Services Prelims Admit Card 2026 Released – Download Hall Ticket Now',
+            'category' => 'Admit Card',
+            'short_description' => 'The Union Public Service Commission (UPSC) has released the admit cards for Civil Services (Prelims) Exam 2026. Download link and guidelines here.',
+            'image_path' => 'uploads/admit_card.png',
+            'content' => '<h2>UPSC Civil Services Prelims 2026 Admit Card Available</h2><p>The Union Public Service Commission (UPSC) has released the e-Admit Card for the Civil Services (Preliminary) Examination 2026. Candidates who have registered can download their call letter from the official portal upsc.gov.in.</p><h3>Important Dates &amp; Details</h3><table><thead><tr><th>Activity</th><th>Dates</th></tr></thead><tbody><tr><td>Admit Card Release</td><td>June 8, 2026</td></tr><tr><td>Prelims Exam Date</td><td>June 21, 2026</td></tr><tr><td>Paper 1 (GS) Timing</td><td>09:30 AM to 11:30 AM</td></tr><tr><td>Paper 2 (CSAT) Timing</td><td>02:30 PM to 04:30 PM</td></tr></tbody></table><h3>Important Exam Day Guidelines</h3><ul><li><strong>Carry a Printed Copy:</strong> Only physical, printed copies of the e-Admit Card are allowed at the exam center.</li><li><strong>Valid Photo ID Card:</strong> You must carry the original photo identity card mentioned in your application form.</li><li><strong>Black Ball Point Pen:</strong> Candidates must use a black ballpoint pen to fill the OMR sheets.</li></ul><h3>Steps to Download</h3><ol><li>Visit upsc.gov.in</li><li>Under "What\'s New", click on "e-Admit Card: Civil Services (Preliminary) Examination, 2026"</li><li>Click on the download link and read instructions carefully</li><li>Choose to log in using either Registration ID or Roll Number</li><li>Enter credentials, download the PDF, and print it immediately</li></ol>'
+        ],
     ];
 
     $stmt = $pdo->prepare("INSERT INTO blogs (title, category, short_description, content, image_path, created_at) VALUES (?, ?, ?, ?, ?, ?)");
@@ -62,6 +83,9 @@ try {
         date('Y-m-d H:i:s', time() - 86400),
         date('Y-m-d H:i:s', time() - 172800),
         date('Y-m-d H:i:s', time() - 259200),
+        date('Y-m-d H:i:s', time() - 345600),
+        date('Y-m-d H:i:s', time() - 432000),
+        date('Y-m-d H:i:s', time() - 518400),
     ];
 
     foreach ($blogs as $i => $blog) {
@@ -69,7 +93,7 @@ try {
         echo "<div class='success'>✅ Inserted: <strong>" . htmlspecialchars($blog['title']) . "</strong> [" . $blog['category'] . "]</div>";
     }
 
-    echo "<h2 style='color:#10b981;margin-top:30px;'>🎉 All 6 sample blogs seeded successfully!</h2>";
+    echo "<h2 style='color:#10b981;margin-top:30px;'>🎉 All 9 sample blogs seeded successfully!</h2>";;
     echo "<p><a href='/' style='background:#3b82f6;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:10px;'>→ Go to Blog Home</a></p>";
 
 } catch (PDOException $e) {
