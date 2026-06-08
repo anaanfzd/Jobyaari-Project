@@ -26,7 +26,7 @@ try {
     <header class="admin-header">
         <div class="container admin-header-container">
             <a href="../index.php" class="logo">
-                <i class="fa-solid fa-graduation-cap"></i> JobYaari <span>Admin</span>
+                <i class="fa-solid fa-graduation-cap"></i> Blog <span>Admin</span>
             </a>
             <div class="admin-nav-right">
                 <span style="color: var(--text-muted); font-size: 14px;">Welcome, <strong><?php echo htmlspecialchars($_SESSION['admin_username']); ?></strong></span>
@@ -39,7 +39,7 @@ try {
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
             <div>
                 <h1 style="font-size: 28px;">Manage Blogs</h1>
-                <p style="color: var(--text-muted); font-size: 14px; margin-top: 4px;">Add, edit, or delete blog articles from JobYaari portal.</p>
+                <p style="color: var(--text-muted); font-size: 14px; margin-top: 4px;">Add, edit, or delete blog articles from the portal.</p>
             </div>
             <a href="add.php" class="btn btn-primary"><i class="fa-solid fa-plus"></i> Add New Blog</a>
         </div>

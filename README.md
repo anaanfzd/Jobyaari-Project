@@ -1,4 +1,4 @@
-# JobYaari - Blog Management System with AJAX Filtering
+# Blog Management System with AJAX Filtering
 
 A responsive, high-end blog portal designed for managing and displaying educational updates such as **Admit Cards**, **Latest Jobs**, and **Exam Results**. Built using Core PHP, MySQL/SQLite (PDO), jQuery, AJAX, and styled with vanilla CSS.
 

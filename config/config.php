@@ -13,11 +13,11 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 // Database Configuration
-define('DB_TYPE', 'sqlite'); // Set to 'mysql' or 'sqlite' for your environment
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'blog_db');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_TYPE', 'mysql'); // Using MySQL for live server
+define('DB_HOST', 'sql202.infinityfree.com');
+define('DB_NAME', 'if0_42085715_jobyaari');
+define('DB_USER', 'if0_42085715');
+define('DB_PASS', '3tiRaf5Q5d0eW'); // ← Replace with your InfinityFree account password
 
 // Paths & URLs
 define('BASE_URL', '/'); // Adjust based on your local web server path if needed

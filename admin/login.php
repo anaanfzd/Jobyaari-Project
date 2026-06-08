@@ -214,7 +214,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <div class="login-container">
         <div class="login-card">
             <div class="login-header">
-                <h1>JobYaari Admin</h1>
+                <h1>Blog Admin</h1>
                 <p>Sign in to manage blog updates</p>
             </div>
 

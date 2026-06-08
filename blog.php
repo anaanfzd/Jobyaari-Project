@@ -28,7 +28,7 @@ try {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo isset($blog) ? htmlspecialchars($blog['title']) . " - JobYaari Blog" : "Blog Detail"; ?></title>
+    <title><?php echo isset($blog) ? htmlspecialchars($blog['title']) . " - Blog Portal" : "Blog Detail"; ?></title>
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
@@ -41,7 +41,7 @@ try {
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.php" class="logo">
-                <i class="fa-solid fa-graduation-cap"></i> JobYaari <span>Blog</span>
+                <i class="fa-solid fa-graduation-cap"></i> Blog <span>Portal</span>
             </a>
             <ul class="nav-links">
                 <li><a href="index.php">Home</a></li>
@@ -104,9 +104,9 @@ try {
     <!-- Footer -->
     <footer style="border-top: 1px solid var(--border-color); padding: 40px 0; margin-top: 80px; background: rgba(11,17,32,0.9); text-align: center; font-size: 14px; color: var(--text-muted);">
         <div class="container">
-            <h3 style="color: #fff; margin-bottom: 8px;">JobYaari Blog</h3>
-            <p style="max-width: 600px; margin: 0 auto 20px auto;">JobYaari is an educational resource helper assisting candidates in acquiring authentic updates regarding Recruitment, Results, and Examination Admit Cards.</p>
-            <p>&copy; <?php echo date('Y'); ?> JobYaari. All rights reserved.</p>
+            <h3 style="color: #fff; margin-bottom: 8px;">Blog Portal</h3>
+            <p style="max-width: 600px; margin: 0 auto 20px auto;">An educational resource helping candidates get authentic updates regarding Recruitment, Results, and Examination Admit Cards.</p>
+            <p>&copy; <?php echo date('Y'); ?>. All rights reserved.</p>
         </div>
     </footer>
 </body>

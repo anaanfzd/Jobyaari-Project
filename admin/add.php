@@ -100,7 +100,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <header class="admin-header">
         <div class="container admin-header-container">
             <a href="../index.php" class="logo">
-                <i class="fa-solid fa-graduation-cap"></i> JobYaari <span>Admin</span>
+                <i class="fa-solid fa-graduation-cap"></i> Blog <span>Admin</span>
             </a>
             <div class="admin-nav-right">
                 <a href="index.php" class="btn btn-secondary" style="padding: 8px 16px;"><i class="fa-solid fa-arrow-left"></i> Dashboard</a>
